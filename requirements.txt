@@ -1,0 +1,17 @@
+# Core Framework
+flask==2.3.0
+flask-cors==4.0.0
+
+# Machine Learning
+tensorflow==2.16.1
+keras==2.16.0
+numpy==1.26.4
+opencv-python==4.9.0.80
+scikit-learn==1.4.0
+
+# Firebase
+firebase-admin==6.4.0
+
+# Utilities
+python-dotenv==1.0.0
+Pillow==10.2.0

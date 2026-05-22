@@ -1,0 +1,17 @@
+{
+  "name": "Crime Detection System",
+  "short_name": "CrimeDetect",
+  "description": "AI-Powered Crime Detection",
+  "start_url": "/demo",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/static/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
